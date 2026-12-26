@@ -1,0 +1,8 @@
+'SigmaPAS.lemma_7_1_supermartingale_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'arrow_impossibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPAS.ERPS.erps_existence_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPAS.ERPS.erps_geometric_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPAS.lyapunov_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPAS.convergence_to_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPAS.identity_preserved_under_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPAS.decay_assumption' depends on axioms: [propext, Classical.choice, Quot.sound]

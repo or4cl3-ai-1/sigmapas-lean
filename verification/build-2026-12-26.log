@@ -1,0 +1,97 @@
+⚠ [7231/7252] Built SigmaPAS.Framework (8.1s)
+warning: SigmaPAS/Framework.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Framework.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7232/7252] Ran SigmaPAS.Framework:irArts
+warning: SigmaPAS/Framework.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Framework.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7233/7252] Built SigmaPAS.Decay (9.4s)
+warning: SigmaPAS/Decay.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Decay.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Decay.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7234/7252] Ran SigmaPAS.Decay:irArts
+warning: SigmaPAS/Decay.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Decay.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Decay.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7242/7252] Built SigmaPAS.ERPS (9.2s)
+warning: SigmaPAS/ERPS.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/ERPS.lean: imports `Mathlib.Topology.MetricSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/ERPS.lean: imports `Mathlib.Topology.MetricSpace.Contracting` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/ERPS.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/ERPS.lean:91:0: automatically included section variable(s) unused in theorem `SigmaPAS.ERPS.Kstar_lt_one_iff`:
+  [CompleteSpace P]
+  [Nonempty P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace P] [Nonempty P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SigmaPAS/ERPS.lean:110:0: automatically included section variable(s) unused in theorem `SigmaPAS.ERPS.K_nonneg`:
+  [CompleteSpace P]
+  [Nonempty P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace P] [Nonempty P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SigmaPAS/ERPS.lean:153:0: automatically included section variable(s) unused in theorem `SigmaPAS.ERPS.K_tendsto_Kstar`:
+  [CompleteSpace P]
+  [Nonempty P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace P] [Nonempty P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SigmaPAS/ERPS.lean:204:0: automatically included section variable(s) unused in theorem `SigmaPAS.ERPS.successive_diff`:
+  [CompleteSpace P]
+  [Nonempty P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace P] [Nonempty P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SigmaPAS/ERPS.lean:269:0: automatically included section variable(s) unused in theorem `SigmaPAS.ERPS.erps_Kstar_nonneg`:
+  [CompleteSpace P]
+  [Nonempty P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace P] [Nonempty P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7243/7252] Ran SigmaPAS.ERPS:irArts
+warning: SigmaPAS/ERPS.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/ERPS.lean: imports `Mathlib.Topology.MetricSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/ERPS.lean: imports `Mathlib.Topology.MetricSpace.Contracting` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/ERPS.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7244/7252] Built SigmaPAS.Supermartingale (15s)
+warning: SigmaPAS/Supermartingale.lean: imports `Mathlib.Probability.Martingale.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Supermartingale.lean: imports `Mathlib.Probability.Martingale.Convergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Supermartingale.lean: imports `Mathlib.Topology.Algebra.InfiniteSum.NatInt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Supermartingale.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Supermartingale.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Supermartingale.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7245/7252] Ran SigmaPAS.Supermartingale:irArts
+warning: SigmaPAS/Supermartingale.lean: imports `Mathlib.Probability.Martingale.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Supermartingale.lean: imports `Mathlib.Probability.Martingale.Convergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Supermartingale.lean: imports `Mathlib.Topology.Algebra.InfiniteSum.NatInt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Supermartingale.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Supermartingale.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Supermartingale.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7246/7252] Built SigmaPAS.DeterministicConvergence (9.9s)
+warning: SigmaPAS/DeterministicConvergence.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/DeterministicConvergence.lean: imports `Mathlib.Order.Filter.AtTopBot.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/DeterministicConvergence.lean: imports `Mathlib.Topology.Algebra.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/DeterministicConvergence.lean: imports `Mathlib.Topology.MetricSpace.Pseudo.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/DeterministicConvergence.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7247/7252] Ran SigmaPAS.DeterministicConvergence:irArts
+warning: SigmaPAS/DeterministicConvergence.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/DeterministicConvergence.lean: imports `Mathlib.Order.Filter.AtTopBot.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/DeterministicConvergence.lean: imports `Mathlib.Topology.Algebra.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/DeterministicConvergence.lean: imports `Mathlib.Topology.MetricSpace.Pseudo.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/DeterministicConvergence.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7248/7252] Built SigmaPAS.Arrow (13s)
+warning: SigmaPAS/Arrow.lean: imports `Mathlib.Topology.TietzeExtension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Arrow.lean: imports `Mathlib.Logic.Equiv.Set` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Arrow.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Arrow.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7249/7252] Ran SigmaPAS.Arrow:irArts
+warning: SigmaPAS/Arrow.lean: imports `Mathlib.Topology.TietzeExtension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Arrow.lean: imports `Mathlib.Logic.Equiv.Set` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Arrow.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SigmaPAS/Arrow.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7250/7252] Built SigmaPAS (3.2s)
+Build completed successfully (7252 jobs).
